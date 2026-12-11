@@ -20,7 +20,7 @@ const SiteFooter: React.FC = () => {
 
       <Ornament size={10} />
 
-      <a className="credit" href="https://keyframeglobal.com" target="_blank" rel="noopener noreferrer">
+      <a className="credit" href="https://keyframeglobal.com/?utm_source=yousefandmalak.com&utm_medium=referral&utm_campaign=wedding_invite_credit" target="_blank" rel="noopener noreferrer">
         Crafted with love by <b>Keyframe Global</b>
       </a>
     </footer>
